@@ -469,23 +469,5 @@ Check source freshness:
 ```bash
 dbt source freshness --target prod --profiles-dir .
 ```
-
-## 10. Current Project Scope and Future Improvements
-
-The repository provides a foundation for extending the project into a more complete automated DataOps platform.
-
-Potential improvements include:
-
-- Implement Airflow DAGs to orchestrate dbt execution.
-- Add a dedicated development and production target with separate Databricks catalogs and schemas.
-- Introduce a Gold layer for analytical reporting.
-- Add automated pull-request validation before production deployment.
-- Pin dbt adapter versions and use the project's locked dependency versions in CI.
-- Add Airflow connections and secure credential management.
-- Add retry policies, task dependencies and failure notifications.
-- Add monitoring and alerting for Airflow workflows.
-- Add documentation generation with `dbt docs generate`.
-
-
 ---
 
