@@ -263,6 +263,8 @@ The workflow runs when:
 7. Runs source freshness checks.
 8. Executes `dbt build` against the production target.
 
+![gitaction workflow](https://github.com/smogalloyubio/Dataops-Airflow-project/blob/main/projectfile/Screenshot%202026-11-28%20at%2011.29.23.png)
+
 ### CI/CD workflow
 
 ```mermaid
