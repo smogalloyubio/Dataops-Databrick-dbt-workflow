@@ -75,9 +75,8 @@ flowchart TD
 | Python 3.12 | Python runtime |
 | uv | Python dependency and environment management |
 | SQL | Data transformation language |
-![dbt dag](https://github.com/smogalloyubio/Dataops-Airflow-project/blob/main/projectfile/Screenshot%202026-12-04%20at%2004.27.05.png)
 ## Repository Structure
-
+![dbt dag](https://github.com/smogalloyubio/Dataops-Airflow-project/blob/main/projectfile/Screenshot%202026-12-04%20at%2004.27.05.png)
 ```text
 Dataops-Airflow-project/
 │
