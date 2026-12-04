@@ -203,6 +203,7 @@ The model joins:
 - Payment dimension
 
 It also calculates business metrics such as:
+![dbt documentation](https://github.com/smogalloyubio/Dataops-Airflow-project/blob/main/projectfile/Screenshot%202026-12-04%20at%2004.13.23.png)
 
 **Gross Amount**
 
