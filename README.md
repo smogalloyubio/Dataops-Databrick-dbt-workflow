@@ -484,12 +484,6 @@ Potential improvements include:
 - Add monitoring and alerting for Airflow workflows.
 - Add documentation generation with `dbt docs generate`.
 
-## Author
-
-**Rukevwe Ubioworo**
-
-- GitHub: [@smogalloyubio](https://github.com/smogalloyubio)
-- Project: [Dataops-Airflow-project](https://github.com/smogalloyubio/Dataops-Airflow-project)
 
 ---
 
